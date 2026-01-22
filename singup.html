@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up on Github</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            color: #2d136b;
+        }
+        h1 {
+            text-align: center;
+        }
+        form div {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #061d66;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: rgb(104, 6, 113);
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #09430c;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sign up for Github</h1>
+    <button> Continue with Google</button>
+    <button> Continue with apple</button>
+    <p>or</p>
+    <form action="" method ="post">
+        <div>
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" placeholder="your email" required>
+        </div>
+        <div>
+            <label for="password">Password*</label>
+            <input type="password" id="password" name="password" placeholder="password" required>
+        </div>
+        <div>
+            <label for="username">Username*</label>
+            <input type="text" id="username" name="username" placeholder="username" required>  
+        </div>
+        <div>
+            <label for="country" >Country/Region*</label>
+            <select id="Country" name="country">
+                <option value="Us">United States</option>
+                <option value="Ke">Kenya</option>
+                <option value="Ug">Uganda</option>
+                <option value="Tz">Tanzania</option>
+                <option value="Uk">United Kingdom</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+        <div>
+            <p>Email preferences</p>
+            <input type="checkbox" id="subscribe" name="subscribe">
+            <label for="subscribe"> Send me occasional announcments and updates.</label>
+        </div>
+        <input type="submit" value="Create account">
+        </form>   
+        
+</body>
+</html>
+
+<!-- The type attribute in input elements helps in input validation -->
+<!-- The 'required' attribute ensures that the fields must be filled before submission-->
+<!-- The id attribute uniquely identifies each element is a web page-->
+<!-- The name attribute is used to refrence form data after a form is submitted -->
+ <!-- The for attribute assigns a label to form input element -->
