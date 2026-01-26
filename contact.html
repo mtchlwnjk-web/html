@@ -40,6 +40,12 @@
     }
     input[type="submit"]:hover {
         background-color: #09430c;
+    } 
+    .query-box {
+        display: block;
+        margin-bottom: 5px;
+        border-color: #577559;
+        border-style: solid;
     }
 </style>
 <body>
@@ -60,21 +66,21 @@
     <div>
         <label> Type of Query*</label><br>
    <label>
+    
 
   <input type="radio" name="query_type" value="general_enquiry" required>
   General Enquiry
 </label><br>
 
 <label>
+    <div class="query-box">   
   <input type="radio" name="query_type" value="support_request">
   Support Request
 </label>
+</div>
 
     </div>
-
-
-
-    <div>
+     <div>
         <label for=" message"> Message*</label>
         <textarea id="message" name="message" rows="4" cols="50"></textarea>
     </div> 
@@ -87,5 +93,6 @@
     <div>
         <input type="submit" value="Submit">
     </div>
+</form>
 </body>
 </html>
