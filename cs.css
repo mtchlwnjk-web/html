@@ -1,0 +1,25 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serifs, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    page-orientation: inherit;
+}
+h1{
+    color: #140431;
+}
+form {
+    background: lavenderblush;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+ul {
+    list-style-type: lower-alpha;
+    padding: 0;
+}
+label {
+    display: ruby-text-container;
+    margin-bottom: 5px;
+    font-weight: inherit;
+}

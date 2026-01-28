@@ -42,7 +42,6 @@
         background-color: #09430c;
     } 
     .query-box {
-        display: block;
         margin-bottom: 5px;
         border-color: #577559;
         border-style: solid;
@@ -64,18 +63,16 @@
         <input type="email" id="email" name="email" >
     </div>
     <div>
-        <label> Type of Query*</label><br>
-   <label>
-    
-
-  <input type="radio" name="query_type" value="general_enquiry" required>
-  General Enquiry
-</label><br>
-
+        <p> Type of Query* </p>
 <label>
     <div class="query-box">   
   <input type="radio" name="query_type" value="support_request">
   Support Request
+</div>
+<div>
+    <input type="radio" name="query_type" value="feedback">
+    Feedback
+</div>
 </label>
 </div>
 
